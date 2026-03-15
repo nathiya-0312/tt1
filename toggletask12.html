@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOGGLE</title>
+</head>
+<body>
+   <h3>Toggle</h3>
+<button onclick="toggleText()">Toggle</button>
+
+<p id="tt">Nature is most beautiful</p>
+
+<script>
+function toggleText(){
+    let p = document.getElementById("tt");
+
+    if(p.style.display === "none"){
+        p.style.display = "block";
+    }else{
+        p.style.display = "none";
+    }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border color</title>
+</head>
+<body>
+    <h3>Change Border Color on Focus</h3>
+
+<input type="text" id="name" placeholder="Enter your name" onfocus="changeBorder()">
+<button onclick="changeBorder()">click</button>
+
+<script>
+function changeBorder(){
+    document.getElementById("name").style.borderColor = "red";
+}
+</script>
+</body>
+</html>

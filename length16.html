@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String len</title>
+</head>
+<body>
+    <h3>Text Length</h3>
+
+<input type="text" id="text" placeholder="Enter text">
+<button onclick="showLength()">Check Length</button>
+
+<p id="result"></p>
+
+<script>
+function showLength(){
+    let value = document.getElementById("text").value;
+    let length = value.length;
+    document.getElementById("result").innerHTML = "Length: " + length;
+}
+</script>
+</body>
+</html>

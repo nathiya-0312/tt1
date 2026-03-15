@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Convert to Uppercase</h3>
+
+<input type="text" id="name" placeholder="Enter text">
+<button onclick="convert()">Convert</button>
+
+<p id="result"></p>
+
+<script>
+function convert(){
+    let text = document.getElementById("name").value;
+    let upper = text.toUpperCase();
+    document.getElementById("result").innerHTML = upper;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count</title>
+</head>
+<body>
+   <h3>count</h3>
+<button onclick="no()">count</button>
+
+<p id="result">count: 0</p>
+
+<script>
+let count = 0;
+
+function no(){
+    count++;
+    document.getElementById("result").innerHTML = "count: " + count;
+}
+</script>
+</body>
+</html>
